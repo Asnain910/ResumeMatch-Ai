@@ -1,0 +1,204 @@
+﻿
+> resume-parser-backend@1.0.0 test
+> jest --verbose --verbose
+
+node.exe : FAIL 
+tests/resumeParser.test.js
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo              
+: NotSpecified: (FAIL     
+tests/resumeParser.test    
+.js:String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId     
+: NativeCommandError
+ 
+  extractName
+    ΓêÜ extracts full name from 
+first line (3 ms)
+    ΓêÜ skips lines with email 
+(1 ms)
+    ΓêÜ handles three-word names
+    ΓêÜ returns null when no 
+name found (1 ms)
+  extractExperience
+    ΓêÜ extracts explicit years 
+(1 ms)
+    ΓêÜ extracts 5+ years 
+pattern
+    ├ù extracts experience 
+range (takes lower bound) (3 ms)
+    ΓêÜ returns 0 for fresher
+    ΓêÜ extracts from 
+"Bachelor's with 5+ years" (1 
+ms)
+
+  ΓùÅ extractExperience ΓÇ║ 
+extracts experience range 
+(takes lower bound)
+
+    
+expect(received).toBe(expected) 
+// Object.is equality
+
+    Expected: 7
+    Received: null
+
+    [0m [90m 35 |[39m
+     [90m 36 |[39m     
+test([32m'extracts experience 
+range (takes lower 
+bound)'[39m[33m,[39m () 
+[33m=>[39m {
+    [31m[1m>[22m[39m[90m 
+37 |[39m         expect(extract
+Experience([32m'7 years of 
+strong hands-on experience'[39m
+))[33m.[39mtoBe([35m7[39m)[
+33m;[39m
+     [90m    |[39m            
+                                
+                                
+[31m[1m^[22m[39m
+     [90m 38 |[39m     
+})[33m;[39m
+     [90m 39 |[39m
+     [90m 40 |[39m     
+test([32m'returns 0 for 
+fresher'[39m[33m,[39m () 
+[33m=>[39m {[0m
+
+      at Object.toBe (tests/resu
+meParser.test.js:37:76)
+
+FAIL tests/jdParser.test.js
+  extractSalary
+    ΓêÜ parses USD range (1 ms)
+    ΓêÜ parses LPA (1 ms)
+    ΓêÜ parses hourly to annual 
+range
+    ΓêÜ parses range with 
+double dash
+    ├ù parses base range in 
+text block (1 ms)
+    ΓêÜ returns null when no 
+salary found (1 ms)
+  extractExperience (JD)
+    ├ù extracts minimum years 
+from JD (1 ms)
+    ΓêÜ extracts 3+ years
+    ΓêÜ extracts 7 years 
+hands-on (1 ms)
+    ΓêÜ returns 0 for 
+fresher/entry-level
+
+  ΓùÅ extractSalary ΓÇ║ parses 
+base range in text block
+
+    
+expect(received).toBeTruthy()
+
+    Received: null
+
+    [0m [90m 25 |[39m     
+test([32m'parses base range in 
+text block'[39m[33m,[39m () 
+[33m=>[39m {
+     [90m 26 |[39m         
+[36mconst[39m salary 
+[33m=[39m 
+extractSalary([32m'The base 
+compensation range for this 
+role in the posted location is: 
+61087 - 104364'[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 
+27 |[39m         expect(salary)
+[33m.[39mtoBeTruthy()[33m;[3
+9m
+     [90m    |[39m            
+            [31m[1m^[22m[39m
+     [90m 28 |[39m     
+})[33m;[39m
+     [90m 29 |[39m
+     [90m 30 |[39m     
+test([32m'returns null when no 
+salary found'[39m[33m,[39m 
+() [33m=>[39m {[0m
+
+      at Object.toBeTruthy 
+(tests/jdParser.test.js:27:24)
+
+  ΓùÅ extractExperience (JD) 
+ΓÇ║ extracts minimum years from 
+JD
+
+    
+expect(received).toBe(expected) 
+// Object.is equality
+
+    Expected: 5
+    Received: 7
+
+    [0m [90m 35 |[39m describ
+e([32m'extractExperience 
+(JD)'[39m[33m,[39m () 
+[33m=>[39m {
+     [90m 36 |[39m     
+test([32m'extracts minimum 
+years from JD'[39m[33m,[39m 
+() [33m=>[39m {
+    [31m[1m>[22m[39m[90m 
+37 |[39m         expect(extract
+Experience([32m'5-7 + years of 
+relevant experience'[39m))[33m
+.[39mtoBe([35m5[39m)[33m;[3
+9m
+     [90m    |[39m            
+                                
+                             
+[31m[1m^[22m[39m
+     [90m 38 |[39m     
+})[33m;[39m
+     [90m 39 |[39m
+     [90m 40 |[39m     
+test([32m'extracts 3+ 
+years'[39m[33m,[39m () 
+[33m=>[39m {[0m
+
+      at Object.toBe 
+(tests/jdParser.test.js:37:73)
+
+PASS tests/skillMatcher.test.js
+  extractSkills
+    ΓêÜ extracts common skills 
+(9 ms)
+    ΓêÜ handles alias 
+normalization (6 ms)
+    ΓêÜ extracts multi-word 
+skills (1 ms)
+  calculateMatch
+    ΓêÜ perfect match scores 
+100 (1 ms)
+    ΓêÜ no match scores 0
+    ΓêÜ partial match scores 
+correctly
+    ΓêÜ returns skill analysis 
+array
+    ΓêÜ empty JD skills returns 
+0
+
+Test Suites: 2 failed, 1 
+passed, 3 total
+Tests:       3 failed, 24 
+passed, 27 total
+Snapshots:   0 total
+Time:        0.884 s, estimated 
+1 s
+Ran all test suites.

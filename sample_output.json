@@ -1,0 +1,182 @@
+{
+    "name": "John Doe",
+    "salary": "$120,000 - $145,000/per year",
+    "yearOfExperience": 5.5,
+    "resumeSkills": [
+        "Python",
+        "Java",
+        "Spring Boot",
+        "Node.js",
+        "React",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "REST API",
+        "GraphQL",
+        "Git",
+        "GitHub",
+        "Agile",
+        "Scrum",
+        "TypeScript",
+        "NestJS",
+        "Express.js",
+        "CI/CD",
+        "Jenkins"
+    ],
+    "matchingJobs": [
+        {
+            "jobId": "JD002",
+            "role": "Full Stack Developer",
+            "aboutRole": "Should have 7 years of strong hands-on experience with Core Java Spring Boot. Should have 4 years of strong hands-on experience with Angular or React.",
+            "salary": "61087 - 104364",
+            "skillsAnalysis": [
+                {
+                    "skill": "Java",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Spring Boot",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Angular",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "React",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "SQL Server",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "MongoDB",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Microservices",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "Kafka",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "REST API",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Docker",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Kubernetes",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Python",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Azure",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "CI/CD",
+                    "presentInResume": true
+                }
+            ],
+            "matchingScore": 64
+        },
+        {
+            "jobId": "JD009",
+            "role": "Full Stack Software Engineer (Build Reliability)",
+            "aboutRole": "We are seeking a Full Stack Software Engineer to design, develop, and continuously improve software solutions ensuring our vehicles can be built and flown reliably.",
+            "salary": "$120,000.00 - $145,000.00/per year",
+            "skillsAnalysis": [
+                {
+                    "skill": "Python",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "PostgreSQL",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "TypeScript",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "C#",
+                    "presentInResume": false
+                },
+                {
+                    "skill": ".NET",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "SQL",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "Angular",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "CI/CD",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Git",
+                    "presentInResume": true
+                }
+            ],
+            "matchingScore": 56
+        },
+        {
+            "jobId": "JD004",
+            "role": "Software Engineer – Astra",
+            "aboutRole": "As a Software Engineer at Astra, you'll build systems that support rocket testing, manufacturing, and launch operations.",
+            "salary": "$130,000 - $160,000 per year",
+            "skillsAnalysis": [
+                {
+                    "skill": "Python",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "AWS",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Kubernetes",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Docker",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "REST API",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "gRPC",
+                    "presentInResume": false
+                },
+                {
+                    "skill": "TypeScript",
+                    "presentInResume": true
+                },
+                {
+                    "skill": "Go",
+                    "presentInResume": false
+                }
+            ],
+            "matchingScore": 75
+        }
+    ]
+}
