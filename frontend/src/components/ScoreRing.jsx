@@ -34,8 +34,8 @@ export default function ScoreRing({ score, size = 90 }) {
     }, [score, circ]);
 
     return (
-        <div className="score-ring-wrap">
-            <svg width={size} height={size} style={{ transform: 'rotate(-90deg)' }}>
+        <div className="score-ring-wrap" style={{ position: 'relative', width: size, height: size }}>
+            <svg width={size} height={size} style={{ transform: 'rotate(-90deg)', display: 'block' }}>
                 {/* Track */}
                 <circle cx={size / 2} cy={size / 2} r={r}
                     fill="none" stroke="var(--border)" strokeWidth={stroke} />
@@ -48,7 +48,15 @@ export default function ScoreRing({ score, size = 90 }) {
                     style={{ filter: `drop-shadow(0 0 6px ${color})`, transition: 'stroke 0.3s' }}
                 />
             </svg>
-            <div style={{ textAlign: 'center', marginTop: -size / 1.95, pointerEvents: 'none' }}>
+            <div style={{
+                position: 'absolute',
+                top: '50%',
+                left: '50%',
+                transform: 'translate(-50%, -50%)',
+                textAlign: 'center',
+                pointerEvents: 'none',
+                width: '100%'
+            }}>
                 <div style={{ fontSize: size / 4.2, fontWeight: 800, color: color }}>{score}%</div>
             </div>
         </div>
